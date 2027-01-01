@@ -210,13 +210,15 @@ ICONS = {
 }
 
 
-def button(t, kind, label):
+def button(t, kind, label, left):
+    """Half-width button. The gap between the pair is drawn inside the images."""
     width = 24 + 12 + len(label) * 9.4
-    x = (484 - width) / 2
-    body = (f'<rect x="1" y="1" width="482" height="54" rx="8" fill="{t["bg"]}" stroke="{t["line"]}" stroke-width="2"/>'
+    edge = 1 if left else 9
+    x = edge + (482 - width) / 2
+    body = (f'<rect x="{edge}" y="1" width="482" height="54" rx="8" fill="{t["bg"]}" stroke="{t["line"]}" stroke-width="2"/>'
             f'<g transform="translate({x:g} 16)" fill="none" stroke="{t["key"]}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">{ICONS[kind]}</g>'
             f'<text x="{x + 36:g}" y="34" {FONT} font-size="17" fill="{t["text"]}" textLength="{len(label) * 9.4:g}" lengthAdjust="spacingAndGlyphs">{label}</text>')
-    return svg(484, 56, label, body)
+    return svg(492, 56, label, body)
 
 
 HAMSTER = ('<g class="bob"><ellipse cx="0" cy="1" rx="15" ry="11" fill="#e9a65c"/><ellipse cx="3" cy="6" rx="10" ry="5.5" fill="#fbe3c2"/>'
@@ -280,7 +282,7 @@ def main():
     OUT.mkdir(exist_ok=True)
     for theme, t in THEMES.items():
         images = {"card": card(t, data, today), "board": board(t, data)}
-        images.update({kind: button(t, kind, label) for kind, label in BUTTONS.items()})
+        images.update({kind: button(t, kind, label, i == 0) for i, (kind, label) in enumerate(BUTTONS.items())})
         for name, image in images.items():
             (OUT / f"{name}-{theme}.svg").write_text(image, encoding="utf-8", newline="\n")
     print({k: v for k, v in data.items() if k != "weeks"}, activity(data["weeks"], today))

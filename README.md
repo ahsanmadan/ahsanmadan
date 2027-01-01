@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-<p><a href="https://www.instagram.com/ahsnramdan/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/instagram-dark.svg"><img src="assets/instagram-light.svg" width="49.5%" alt="Instagram"></picture></a><a href="https://github.com/ahsanmadan?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repositories-dark.svg"><img src="assets/repositories-light.svg" width="49.5%" align="right" alt="Repositories"></picture></a></p>
+<p><a href="https://www.instagram.com/ahsnramdan/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/instagram-dark.svg"><img src="assets/instagram-light.svg" width="49.9%" alt="Instagram"></picture></a><a href="https://github.com/ahsanmadan?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repositories-dark.svg"><img src="assets/repositories-light.svg" width="49.9%" alt="Repositories"></picture></a></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/board-dark.svg">
