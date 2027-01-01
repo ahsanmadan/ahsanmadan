@@ -14,7 +14,7 @@ A private money tracker for Android. Log a transaction, check a budget, and see 
 
 Built with Kotlin, Jetpack Compose, Room, Hilt.
 
-<br clear="all">
+<br clear="all"><br>
 
 <a href="https://github.com/ahsanmadan/siagakita"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/siagakita-dark.svg"><img src="assets/siagakita-light.svg" align="left" width="48%" alt="A relief tent with a radio mast, a map, and supply crates"></picture></a>
 
@@ -24,7 +24,7 @@ Disaster response coordination, built for KMIPN VIII 2026. Incidents, shelters, 
 
 Built with Next.js, TypeScript, Supabase, MapLibre.
 
-<br clear="all">
+<br clear="all"><br>
 
 <a href="https://github.com/ahsanmadan/RiskCalc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/riskcalc-dark.svg"><img src="assets/riskcalc-light.svg" align="left" width="48%" alt="A clinic with a heart trace in the window"></picture></a>
 
@@ -34,7 +34,7 @@ A heart-risk screening simulation that runs offline on your phone. Four question
 
 Built with Kotlin, Jetpack Compose, Python.
 
-<br clear="all">
+<br clear="all"><br>
 
 <a href="https://github.com/ahsanmadan/SaditaSystem"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sadita-dark.svg"><img src="assets/sadita-light.svg" align="left" width="48%" alt="A decoration shop with a flower-framed greeting board outside"></picture></a>
 
@@ -44,7 +44,7 @@ Orders, pricing, and payments for Sadita Decoration, a business that makes greet
 
 Built with Laravel, Filament, MySQL, Tailwind CSS.
 
-<br clear="all">
+<br clear="all"><br>
 
 <a href="https://github.com/ahsanmadan/sajiola"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sajiola-dark.svg"><img src="assets/sajiola-light.svg" align="left" width="48%" alt="A food stall with steaming pots and stacked plates"></picture></a>
 
@@ -54,7 +54,7 @@ A catering platform for menus, portions, and event orders. I am lead programmer 
 
 Built with Next.js, TypeScript, Tailwind CSS.
 
-<br clear="all">
+<br clear="all"><br>
 
 ## Around the corner
 
